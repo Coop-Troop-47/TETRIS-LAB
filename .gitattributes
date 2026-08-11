@@ -1,0 +1,7 @@
+# Normalise line endings across platforms (CRLF on checkout for Windows
+# users, LF in the repository).
+* text=auto eol=lf
+
+# Binary assets are never touched.
+*.mp4 binary
+*.png binary
